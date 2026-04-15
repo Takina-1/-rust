@@ -1,0 +1,17 @@
+# Rust build output
+/target
+src/*/target
+src/*/Cargo.lock
+
+# IDE
+.idea/
+.vscode/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+target
